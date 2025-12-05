@@ -1,5 +1,4 @@
 # Lab-Task-2
-<br>
 This is my second Github Repository
 <br>
 Author: Ali Raza
